@@ -1,0 +1,6 @@
+name: computer_vision
+dependencies:
+  - python=3.14.1
+  - pip
+  - pip:
+      - -r requirements.txt
